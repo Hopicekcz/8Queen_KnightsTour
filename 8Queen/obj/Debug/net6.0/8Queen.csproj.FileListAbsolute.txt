@@ -1,0 +1,14 @@
+R:\PRG\4E\8Queen\8Queen\bin\Debug\net6.0\8Queen.exe
+R:\PRG\4E\8Queen\8Queen\bin\Debug\net6.0\8Queen.deps.json
+R:\PRG\4E\8Queen\8Queen\bin\Debug\net6.0\8Queen.runtimeconfig.json
+R:\PRG\4E\8Queen\8Queen\bin\Debug\net6.0\8Queen.dll
+R:\PRG\4E\8Queen\8Queen\bin\Debug\net6.0\8Queen.pdb
+R:\PRG\4E\8Queen\8Queen\obj\Debug\net6.0\8Queen.GeneratedMSBuildEditorConfig.editorconfig
+R:\PRG\4E\8Queen\8Queen\obj\Debug\net6.0\8Queen.AssemblyInfoInputs.cache
+R:\PRG\4E\8Queen\8Queen\obj\Debug\net6.0\8Queen.AssemblyInfo.cs
+R:\PRG\4E\8Queen\8Queen\obj\Debug\net6.0\8Queen.csproj.CoreCompileInputs.cache
+R:\PRG\4E\8Queen\8Queen\obj\Debug\net6.0\8Queen.dll
+R:\PRG\4E\8Queen\8Queen\obj\Debug\net6.0\refint\8Queen.dll
+R:\PRG\4E\8Queen\8Queen\obj\Debug\net6.0\8Queen.pdb
+R:\PRG\4E\8Queen\8Queen\obj\Debug\net6.0\8Queen.genruntimeconfig.cache
+R:\PRG\4E\8Queen\8Queen\obj\Debug\net6.0\ref\8Queen.dll

@@ -1,0 +1,1 @@
+The Chess 8Queen and Knight´s tour problem solution calculator for any specified number-sized board.
